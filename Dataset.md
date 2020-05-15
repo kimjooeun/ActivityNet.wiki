@@ -50,4 +50,4 @@ ActivityNet-Entities는 ActivityNet Captions 비디오 데이터셋을 기반으
 
  
 
-여러 npy파일을 h5로 합치면 데이터 로딩 속도가 향상된다.
+> 여러 npy파일을 h5로 합치면 데이터 로딩 속도가 향상된다.
