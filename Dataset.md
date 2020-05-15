@@ -21,9 +21,6 @@ ActivityNet-Entities는 ActivityNet Captions 비디오 데이터셋을 기반으
 - data/tools/stanford-corenlp-full-2018-02-27 **(4.0K)**
     - grounding evaluation을 위한 dataset이다.
 - data/data/anet/cap_anet_trainval.json **(16M)** && /data/data/anet/dic_anet.json **(5.9M)**
-
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d2d6f834-e5c5-45b8-be68-c270e86db98e/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d2d6f834-e5c5-45b8-be68-c270e86db98e/Untitled.png)
-
     - vocab: the 431 object classes (not including the background class)
         - annotations
             - [video name]: identifier of video
@@ -63,5 +60,4 @@ ActivityNet-Entities는 ActivityNet Captions 비디오 데이터셋을 기반으
     - 코드 실행시키기 위한 dataset 경로 저장 파일
 
  
-
-> 여러 npy파일을 h5로 합치면 데이터 로딩 속도가 향상된다.
+**여러 npy파일을 h5로 합치면 데이터 로딩 속도가 향상된다.**
